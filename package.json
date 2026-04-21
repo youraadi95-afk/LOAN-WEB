@@ -1,0 +1,15 @@
+{
+  "name": "makan-finance-loans",
+  "version": "1.0.0",
+  "description": "India's fastest loan platform: Gold, Home, Car, Business Loans from 8.75% p.a.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "echo 'Static site - open index.html'",
+    "build": "echo 'No build needed for static site'",
+    "start": "echo 'Static site ready for deployment'"
+  },
+  "keywords": ["loans", "finance", "gold-loan", "home-loan"],
+  "author": "MakanFinance",
+  "license": "MIT",
+  "type": "commonjs"
+}
